@@ -1,0 +1,163 @@
+1) archivo: estilos.css
+
+/* --- Contenedor general para el ejemplo --- */
+
+.contenedor-enlaces {
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    padding: 30px;
+
+    background-color: #fcfcfc;
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+    max-width: 500px;
+
+}
+
+
+
+.contenedor-enlaces p {
+
+    color: #444;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* --- ESTILOS DE LOS ENLACES CON PSEUDOCLASES --- */
+
+
+
+/* 1. Estado inicial o no visitado (:link) */
+
+.enlace-moderno:link {
+
+    color: #0076d6;
+
+    text-decoration: none; /* Quitamos el subrayado clásico */
+
+    font-weight: 600;
+
+    padding: 2px 6px;
+
+    border-bottom: 2px solid transparent; /* Línea invisible lista para la animación */
+
+    transition: all 0.3s ease; /* Suaviza la transición de los cambios */
+
+}
+
+
+
+/* 2. Estado cuando el enlace ya fue visitado (:visited) */
+
+.enlace-moderno:visited {
+
+    color: #6f42c1; /* Tono morado elegante, menos agresivo que el nativo */
+
+}
+
+
+
+/* 3. Estado cuando el usuario pasa el cursor por encima (:hover) */
+
+.enlace-moderno:hover {
+
+    color: #004b87; /* Azul más oscuro */
+
+    background-color: #e6f2ff; /* Fondo sutil */
+
+    border-bottom: 2px solid #004b87; /* Aparece el subrayado estilizado */
+
+    border-radius: 4px;
+
+}
+
+
+
+/* 4. Estado en el momento exacto del clic (:active) */
+
+.enlace-moderno:active {
+
+    color: #ff5722; /* Cambia a naranja/rojo al presionar */
+
+    background-color: #ffebe5;
+
+    border-bottom-color: #ff5722;
+
+}
+
+
+
+2) Archivo html: index.html
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejemplo de Pseudoclases en Enlaces</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+
+
+    <div class="contenedor-enlaces">
+
+        <h2>Recursos Recomendados</h2>
+
+        <p>
+
+            Para aprender más sobre desarrollo web, puedes visitar la documentación oficial de 
+
+            <a href="https://developer.mozilla.org" target="_blank" class="enlace-moderno">MDN Web Docs</a> 
+
+            o buscar tutoriales interactivos en 
+
+            <a href="https://www.w3schools.com" target="_blank" class="enlace-moderno">W3Schools</a>.
+
+        </p>
+
+    </div>
+
+
+
+</body>
+
+</html>
+
+
+
+1) Contenedor .contenedor-enlaces
+Este bloque envuelve el texto y los enlaces. Su función es dar formato general: tipografía clara, 
+fondo suave, bordes redondeados y sombra ligera. Así, el párrafo y los enlaces se presentan dentro 
+
+de un recuadro ordenado y atractivo.
+
+2) Pseudoclases en los enlaces (:link, :visited, :hover, :active)
+Aquí se definen los diferentes estados de los enlaces:
+
+* link → estilo inicial, enlaces azules sin subrayado clásico.
+
+* visited → cambia a morado cuando el enlace ya fue visitado.
+
+* hover → al pasar el cursor, se oscurece el azul, aparece un fondo celeste y un subrayado estilizado.
+
+* active → al hacer clic, se vuelve naranja/rojo con fondo cálido.
+
+En conjunto, estos estilos hacen que los enlaces sean más dinámicos y modernos, mejorando la experiencia
+ visual e interactiva del usuario.

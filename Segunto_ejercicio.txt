@@ -1,0 +1,253 @@
+1) archivo: estilos.css
+
+/* Clase 1: Formato para bloques de texto y párrafos */
+
+.formato-texto {
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    line-height: 1.6;
+
+    color: #333333;
+
+    background-color: #f9f9f9;
+
+    padding: 20px;
+
+    border-left: 5px solid #0076d6;
+
+    border-radius: 4px;
+
+    margin-bottom: 25px;
+
+}
+
+Definicion:
+
+En el archivo estilos.css, esta clase se aplica al bloque de texto con el título “Fomento a la Lectura”.
+ Lo que hace es darle una tipografía clara, un color gris oscuro al texto, un fondo suave, espacio interno
+  con padding, un borde azul en el lado izquierdo y esquinas redondeadas. Así el párrafo se ve más 
+  atractivo y destacado dentro de la página.
+
+
+
+/* Clase 2: Formato para contenedores que albergan tablas */
+
+.formato-tabla {
+
+    font-family: Arial, sans-serif;
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background-color: #ffffff;
+
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+    border-radius: 6px;
+
+}
+
+
+Definicion:
+Esta clase se usa en el contenedor que incluye la tabla de libros.
+ Le da un fondo blanco, sombra ligera, bordes redondeados y espacio interno. Con esto, 
+ la tabla aparece dentro de un recuadro elegante y separado visualmente del resto del contenido.
+
+
+/* Estilos internos para la tabla dentro de la clase correspondiente */
+
+.formato-tabla table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 10px;
+
+}
+
+
+
+.formato-tabla th {
+
+    background-color: #0076d6;
+
+    color: white;
+
+    font-weight: bold;
+
+    text-align: left;
+
+    padding: 12px;
+
+}
+
+
+
+.formato-tabla td {
+
+    padding: 12px;
+
+    border-bottom: 1px solid #e0e0e0;
+
+    color: #555555;
+
+}
+
+
+
+/* Efecto cebra para las filas de la tabla */
+
+.formato-tabla tr:nth-child(even) {
+
+    background-color: #f2f8fc;
+
+
+}
+
+
+
+b) archivo HTML: index.html
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Visualización de Libros Recomentados</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+
+
+    <div class="formato-texto">
+
+        <h2>Fomento a la Lectura</h2>
+
+        <p>
+
+            La lectura es una de las herramientas más poderosas para expandir nuestro conocimiento, 
+
+            desarrollar la empatía y mejorar nuestras habilidades cognitivas. Sumergirse en las páginas 
+
+            de un buen libro nos permite viajar en el tiempo, explorar universos fantásticos o comprender 
+
+            complejos conceptos científicos desde la comodidad de nuestro hogar. A continuación, se presenta 
+
+            una breve selección de obras imprescindibles que abarcan diferentes épocas y géneros literarios.
+
+        </p>
+
+    </div>
+
+
+
+    <div class="formato-tabla">
+
+        <h3>Tabla de Libros Recomendados</h3>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Título</th>
+
+                    <th>Autor</th>
+
+                    <th>Año</th>
+
+                    <th>Género</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>Don Quijote de la Mancha</td>
+
+                    <td>Miguel de Cervantes</td>
+
+                    <td>1605</td>
+
+                    <td>Novela / Sátira</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>1984</td>
+
+                    <td>George Orwell</td>
+
+                    <td>1949</td>
+
+                    <td>Distopía / Ciencia ficción</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Cien años de soledad</td>
+
+                    <td>Gabriel García Márquez</td>
+
+                    <td>1967</td>
+
+                    <td>Realismo mágico</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>El Principito</td>
+
+                    <td>Antoine de Saint-Exupéry</td>
+
+                    <td>1943</td>
+
+                    <td>Literatura infantil / Filosófico</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+
+</body>
+
+
+</html>
+
+
+
+3) Estilos de la tabla dentro de .formato-tabla
+
+Aquí se definen los estilos específicos de la tabla:
+
+Los encabezados (th) tienen fondo azul, texto blanco y negrita.
+
+Las celdas (td) tienen espacio interno y una línea gris debajo.
+
+Se aplica un efecto “cebra” alternando el color de las filas pares con un azul muy claro.
+
+Esto hace que la tabla de libros recomendados sea más legible y profesional.

@@ -1,0 +1,164 @@
+1) Inline CSS
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Ejemplo CSS en Línea</title>
+
+</head>
+
+<body>
+
+    <h1 style="color: blue; text-align: center;">Este es un título azul y centrado</h1>
+
+</body>
+
+</html>
+
+Definicion: 
+El CSS en línea consiste en escribir los estilos directamente dentro 
+de la etiqueta HTML usando el atributo style. Esto permite aplicar cambios 
+rápidos y específicos a un solo elemento, como por ejemplo darle color y alineación 
+a un título. Sin embargo, esta técnica mezcla el contenido con el diseño, lo que dificulta
+ la organización y el mantenimiento del código en proyectos grandes.
+
+ En este ejemplo, el estilo está dentro de la etiqueta <h1> usando style.
+  Esto hace que el título se vea azul y centrado, pero solo afecta a ese elemento específico.
+
+--------------------------------------------------------------------------------------------------------------------
+
+2) CSS Interno
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Ejemplo CSS Interno</title>
+
+    
+
+    <style>
+
+        h1 {
+
+            color: blue;
+
+            text-align: center;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Este es un título azul y centrado</h1>
+
+</body>
+
+</html>
+
+
+Definicion:
+El CSS interno se coloca dentro del mismo documento HTML, en la sección <style> del <head>. 
+De esta manera, los estilos se aplican a todos los elementos de la página según las reglas definidas.
+ Es más ordenado que el CSS en línea porque centraliza la configuración en un solo bloque, aunque solo 
+ afecta a la página en la que está escrito, lo que obliga a repetir el código si se tienen varias páginas.
+
+ En este ejemplo, el estilo está en la sección <style> del <head>. Así, todos los títulos 
+ <h1> de esa página se muestran azules y centrados. Es más ordenado que inline, pero solo funciona 
+ en esa página.
+
+
+-----------------------------------------------------------------------------------------------------------------------
+
+
+3) CSS Externo (External CSS)
+a) archivo: index.html
+
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Ejemplo CSS Externo</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+
+
+    <h1>Este es un título azul y centrado</h1>
+
+
+
+</body>
+
+</html>
+
+
+
+b) estilos.css
+
+/* Este archivo solo contiene código CSS puro */
+
+h1 {
+
+    color: blue;
+
+    text-align: center;
+
+}
+
+
+Definicion:
+El CSS externo guarda las reglas de estilo en un archivo separado con extensión .css,
+ que se enlaza al HTML mediante la etiqueta <link>. Esta técnica separa completamente el 
+ contenido del diseño, lo que hace que el código sea más limpio y profesional. Además, permite 
+ reutilizar el mismo archivo de estilos en múltiples páginas, siendo la opción más recomendada
+  para proyectos grandes y colaborativos.
+
+En este ejemplo, el estilo está en un archivo aparte (estilos.css) enlazado con <link>.
+ Esto logra que los títulos <h1> sean azules y centrados en cualquier página que use ese archivo, 
+ separando contenido y diseño de forma más profesional.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

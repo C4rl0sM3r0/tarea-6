@@ -1,0 +1,170 @@
+1) archivo: estilos.css
+
+body {
+
+    font-family: sans-serif;
+
+    background-color: #f5f5f5;
+
+    padding: 20px;
+
+}
+
+
+
+/* --- EL CONTENEDOR (La clave del ejemplo) --- */
+
+.contenedor-productos {
+
+    background-color: #ffffff;
+
+    border: 2px solid #333333;
+
+    padding: 20px;
+
+    border-radius: 6px;
+
+    
+
+    /* Propiedad fundamental del ejercicio para evitar el colapso del padre */
+
+    overflow: hidden; 
+
+}
+
+
+
+/* --- ELEMENTOS FLOTANTES (Cajas de productos) --- */
+
+.producto {
+
+    float: left;              /* Hace que los productos se alineen uno al lado del otro */
+
+    width: 22%;               /* Aproximadamente 4 columnas por fila */
+
+    height: 100px;
+
+    margin: 1.5%;             /* Pequeña separación entre las cajas */
+
+    background-color: #ffffff;
+
+    border: 2px solid #444444;
+
+    border-radius: 4px;
+
+    
+
+    /* Centrado del texto dentro de cada caja */
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-weight: bold;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* --- Estilo para el elemento posterior --- */
+
+.texto-siguiente {
+
+    margin-top: 25px;
+
+    padding: 10px;
+
+    background-color: #e0e0e0;
+
+    text-align: center;
+
+
+}
+
+
+
+2) Archivo html: index.html
+
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eliminación de Elementos Flotantes</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+
+
+    <section class="contenedor-productos">
+
+        
+
+        <div class="producto">Product</div>
+
+        <div class="producto">Product</div>
+
+        <div class="producto">Product</div>
+
+        <div class="producto">Product</div>
+
+        
+
+        <div class="producto">Product</div>
+
+        <div class="producto">Product</div>
+
+        <div class="producto">Product</div>
+
+        <div class="producto">Product</div>
+
+
+
+    </section>
+
+
+
+    <p class="texto-siguiente">
+
+        Este texto aparece correctamente debajo del contenedor porque el truco del overflow limpió la flotación.
+
+    </p>
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+1) El contenedor .contenedor-productos
+Este bloque agrupa todas las cajas de productos. Se le da fondo blanco, borde, padding y esquinas 
+redondeadas. Lo más importante es la propiedad overflow: hidden;, que evita que el contenedor 
+“colapse” cuando dentro hay elementos flotantes. Gracias a esto, el párrafo que viene después 
+aparece correctamente debajo del contenedor y no se superpone.
+
+2) Los elementos flotantes .producto
+Cada caja de producto usa float: left;, lo que hace que se alineen una al lado de la otra formando 
+columnas. Se les da un ancho fijo (22%), altura, márgenes para separación, borde y color de fondo. 
+Además, se usa display: flex; para centrar el texto dentro de cada caja. En conjunto, esto crea una 
+cuadrícula de productos ordenada y visualmente clara.
